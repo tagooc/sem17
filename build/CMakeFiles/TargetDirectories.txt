@@ -1,0 +1,3 @@
+/Users/sheband/sem17/build/CMakeFiles/run.dir
+/Users/sheband/sem17/build/CMakeFiles/edit_cache.dir
+/Users/sheband/sem17/build/CMakeFiles/rebuild_cache.dir
